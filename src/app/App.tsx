@@ -108,27 +108,27 @@ const SERVICES = [
 
 const GALLERY = [
   {
-    url: "https://images.unsplash.com/photo-1761470575018-135c213340eb?w=800&h=900&fit=crop&auto=format",
+    url: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFZvgzUyRT6ezLdM3uD9CRjKFbnDysexCzMGA0fCkJRlqV-bMz5228ztVcKdf-_4sK21ecu-XSR2zxkapwj7X3SUrh4nq_jMVbh8VWYc_JL3eCUMSfDEfJaPpdnK-ObBaVoDLTq=s680-w680-h510-rw",
     alt: "Serene modern steam room with ambient candlelight",
     tall: true,
   },
   {
-    url: "https://images.unsplash.com/photo-1543157145-f78c636d023d?w=600&h=420&fit=crop&auto=format",
+    url: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEB3uUdWgjMbpCW_hyJwPGtVcTlW6OCNxXCkYuvrbyfnh2v1vNRhpRGLXdLDmX026BMgxUtS0m_7gzy5L1xcyyjhHJNBey6jbiGxTqXrr1p2zF7ZHWvmYSg3N0bWJMj-Fdf5pqz=s680-w680-h510-rw",
     alt: "Botanical dried floral arrangement in cream tones",
     tall: false,
   },
   {
-    url: "https://images.unsplash.com/photo-1771808022279-cf15a2a9eaca?w=600&h=420&fit=crop&auto=format",
+    url: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFzAIS9gf_8jAsHZPVZ6G0FeY1CIdA98pgozG3Qh7RflZWHFxV9nhT8Fpl6NBsQMVL7U_0qMDNEE_QdGT43tvFVyjX2l4c5AU3MAwtnf-ScG2TKhxOzwvZI3Ii653JlWZDMSxya=s680-w680-h510-rw",
     alt: "Elegant bridal beauty — hijab bridal look",
     tall: false,
   },
   {
-    url: "https://images.unsplash.com/photo-1714648775497-9f54f75eb3ea?w=600&h=420&fit=crop&auto=format",
+    url: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHn44rPbhh2FSDyX-oe4QGfK0yLQem6tSUor2kMTbQt0FbJMBPEI8ZM3EgQtljw8pm3S2G7XYZAPMMXJaTuaKvgBes7CGUowfePGGw2UWEmDCTQSdTtWwhkH6RYLXotq5m96pw=s680-w680-h510-rw",
     alt: "Luxury spa treatment room with white tub",
     tall: false,
   },
   {
-    url: "https://images.unsplash.com/photo-1622902321591-ee5e1fc3f9f4?w=600&h=420&fit=crop&auto=format",
+    url: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGCZIeQM8ulnmMjaSlomRAD1Al9K9VvBWU75N8mSyBqbtb0lUGkujA6s3c1ujPY8L4n_Bod8LgIUE8E3pAKGAOgR-XQJD2zKpLKogZfUYwdZqRLQSkJM3h04jqlQQtbevo7Hy0qew=s680-w680-h510-rw",
     alt: "White and pink floral beauty aesthetic",
     tall: false,
   },
@@ -384,7 +384,7 @@ export default function App() {
         {/* Background */}
         <div className="absolute inset-0 bg-[#D4CEC4]">
           <img
-            src="https://images.unsplash.com/photo-1761470575018-135c213340eb?w=1920&h=1080&fit=crop&auto=format"
+            src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFtsUmrl30e2wOp0sgdN49-uYHCl2ARxQvc2_OfRVGVXM3JwT-cc0kW-OcvjQddcOgOu8sQCGrkwuo-4mUuyOoTMRLZPn9F2gvfHRzrh7AI3NqVhKyoaqtmL4vzhTK248HGRmY1=s680-w680-h510-rw"
             alt="Serene spa steam room with warm candlelight ambience"
             className="w-full h-full object-cover"
           />
@@ -527,7 +527,7 @@ export default function App() {
       <section id="hammam" className="relative overflow-hidden">
         <div className="relative h-[480px] sm:h-[580px] lg:h-[680px] bg-[#1A3F3C]">
           <img
-            src="https://images.unsplash.com/photo-1737455339797-36bf591cec31?w=1920&h=900&fit=crop&auto=format"
+            src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFZvgzUyRT6ezLdM3uD9CRjKFbnDysexCzMGA0fCkJRlqV-bMz5228ztVcKdf-_4sK21ecu-XSR2zxkapwj7X3SUrh4nq_jMVbh8VWYc_JL3eCUMSfDEfJaPpdnK-ObBaVoDLTq=s680-w680-h510-rw"
             alt="Ornate hammam interior with central fountain and Moorish arches"
             className="w-full h-full object-cover opacity-60"
           />
